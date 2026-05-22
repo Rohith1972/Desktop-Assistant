@@ -1,0 +1,89 @@
+# =========================
+# Python
+# =========================
+
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# SQLite database
+*.db
+
+# Logs
+*.log
+
+# Pytest
+.pytest_cache/
+
+# VS Code
+.vscode/
+
+# =========================
+# Node / Electron
+# =========================
+
+node_modules/
+
+dist/
+build/
+
+# Electron builds
+out/
+
+# =========================
+# Playwright
+# =========================
+
+playwright-report/
+test-results/
+
+# =========================
+# OS Files
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# Temporary Files
+# =========================
+
+tmp/
+temp/
+
+# =========================
+# Audio Files
+# =========================
+
+*.wav
+*.mp3
+
+# =========================
+# Screenshots
+# =========================
+
+*.png
+*.jpg
+
+# =========================
+# IDE
+# =========================
+
+.idea/
+
+# =========================
+# Whisper Models
+# =========================
+
+models/
+
+# =========================
+# TTS Models
+# =========================
+
+*.onnx
