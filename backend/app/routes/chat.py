@@ -2,6 +2,8 @@ from fastapi import APIRouter, HTTPException
 
 from app.models.chat_models import ChatRequest
 
+from app.services.ai_service import generate_ai_response
+
 router = APIRouter()
 
 @router.post("/chat")
@@ -16,8 +18,13 @@ def chat(req: ChatRequest):
                 detail="Message cannot be empty"
             )
 
+        # Generate AI response
+        ai_response = generate_ai_response(
+            req.message
+        )
+
         return {
-            "response": f"You said: {req.message}"
+            "response": ai_response
         }
 
     except Exception as e:
